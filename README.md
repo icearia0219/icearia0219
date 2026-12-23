@@ -7,7 +7,7 @@
 
 我在找 **AI Agent 工程师** 的工作，主要做 Agent Runtime、工具调用和 RAG。常用 Go、Python 和 TypeScript。
 
-[邮件联系](mailto:1749504068@qq.com) · [个人博客](https://icearia0219.github.io/) · [QuoteFlow 演示](https://github.com/icearia0219/QuoteFlow-Desktop/blob/main/docs/QuoteFlow-demo-0.34.mp4)
+[邮件联系](mailto:1749504068@qq.com) · [个人博客](https://icearia0219.github.io/) · [QuoteFlow · 67 秒演示](https://icearia0219.github.io/quoteflow/)
 
 ## 开源贡献
 
@@ -33,7 +33,7 @@
 
 ## 代表项目
 
-**[QuoteFlow](https://github.com/icearia0219/QuoteFlow-Desktop) · 智能报价桌面应用**
+**[QuoteFlow](https://github.com/icearia0219/QuoteFlow-Desktop#readme) · 智能报价与销售跟单 CRM**
 
 客户说“纸袋改成 300 个，盒子先不要了”。Agent 提取改动，Go 按阶梯价把总额从 2,440 元重算为 720 元。销售能对照原话查看[两版报价的差异](https://github.com/icearia0219/QuoteFlow-Desktop/blob/main/docs/Demo-0.34.md)，确认后再发送。
 
