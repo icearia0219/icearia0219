@@ -7,7 +7,7 @@
 
 我在找 **AI Agent 工程师** 的工作，主要做 Agent Runtime、工具调用和 RAG。常用 Go、Python 和 TypeScript。
 
-[邮件联系](mailto:1749504068@qq.com) · [个人博客](https://icearia0219.github.io/) · [QuoteFlow · 67 秒演示](https://icearia0219.github.io/quoteflow/)
+[邮件联系](mailto:1749504068@qq.com) · [个人博客](https://icearia0219.github.io/) · [QuoteFlow · 48 秒实录](https://icearia0219.github.io/quoteflow/)
 
 ## 开源贡献
 
@@ -35,7 +35,7 @@
 
 **[QuoteFlow](https://github.com/icearia0219/QuoteFlow-Desktop#readme) · 智能报价与销售跟单 CRM**
 
-客户说“纸袋改成 300 个，盒子先不要了”。Agent 提取改动，Go 按阶梯价把总额从 2,440 元重算为 720 元。销售能对照原话查看[两版报价的差异](https://github.com/icearia0219/QuoteFlow-Desktop/blob/main/docs/Demo-0.34.md)，确认后再发送。
+客户分三条消息询价，临发送又把数量从 100 个改成 200 个。Agent 合并来信，Go 按阶梯价重新核算。工作台保留旧稿、撤销发送确认，销售[对比两版报价](https://github.com/icearia0219/QuoteFlow-Desktop/blob/main/docs/Demo-0.34.md)后再发送。
 
 [下载 Windows 版](https://github.com/icearia0219/QuoteFlow-Desktop/releases/latest) · [137 条用例评测](https://github.com/icearia0219/QuoteFlow-Desktop/blob/main/docs/eval-delta-v10.json)
 
