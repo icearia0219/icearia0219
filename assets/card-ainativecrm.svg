@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="230" viewBox="0 0 600 230">
-  <rect x="1" y="1" width="598" height="228" rx="18" fill="#fffefa" stroke="#e6e9e3"/>
-  <path d="M32 27h28" stroke="#456b55" stroke-width="2"/>
-  <text x="72" y="32" fill="#627168" font-family="Arial,sans-serif" font-size="12" letter-spacing="2.1">03 / AGENT WORKFLOW</text>
-  <text x="32" y="100" fill="#17251e" font-family="Georgia,'Noto Serif SC',serif" font-size="31">AiNativeCrm</text>
-  <text x="32" y="132" fill="#46564c" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="16">带审批恢复的销售跟进助手</text>
-  <text x="32" y="184" fill="#627168" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.1">WEKNORA  /  POSTGRESQL</text>
-  <circle cx="503" cy="118" r="62" fill="#f2f5ef"/>
-  <rect x="476" y="82" width="54" height="72" rx="7" fill="#fffefa" stroke="#87a78e" stroke-width="2"/>
-  <path d="M488 101h30M488 113h22M488 125h27" stroke="#456b55" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="519" cy="142" r="13" fill="#456b55"/><path d="m513 142 4 4 8-9" fill="none" stroke="#fffefa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1" y="1" width="598" height="228" rx="18" fill="#f8fafd" stroke="#e1e8f0"/>
+  <path d="M32 27h28" stroke="#496b91" stroke-width="2"/>
+  <text x="72" y="32" fill="#68798d" font-family="Arial,sans-serif" font-size="12" letter-spacing="2.1">03 / AGENT WORKFLOW</text>
+  <text x="32" y="100" fill="#1d2d42" font-family="Georgia,'Noto Serif SC',serif" font-size="31">AiNativeCrm</text>
+  <text x="32" y="132" fill="#52657b" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="16">带审批恢复的销售跟进助手</text>
+  <text x="32" y="184" fill="#68798d" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.1">WEKNORA  /  POSTGRESQL</text>
+  <circle cx="503" cy="118" r="62" fill="#eef3f8"/>
+  <rect x="476" y="82" width="54" height="72" rx="7" fill="#f8fafd" stroke="#9aafc5" stroke-width="2"/>
+  <path d="M488 101h30M488 113h22M488 125h27" stroke="#496b91" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="519" cy="142" r="13" fill="#496b91"/><path d="m513 142 4 4 8-9" fill="none" stroke="#f8fafd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
