@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="230" viewBox="0 0 600 230">
-  <rect x="1" y="1" width="598" height="228" rx="18" fill="#fffefa" stroke="#e6e9e3"/>
-  <path d="M32 27h28" stroke="#456b55" stroke-width="2"/>
-  <text x="72" y="32" fill="#627168" font-family="Arial,sans-serif" font-size="12" letter-spacing="2.1">04 / OPEN SOURCE</text>
-  <text x="32" y="100" fill="#17251e" font-family="Georgia,'Noto Serif SC',serif" font-size="34">28 merged PRs</text>
-  <text x="32" y="132" fill="#46564c" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="16">参与 6 个项目 · 23 个合并于腾讯 WeKnora</text>
-  <text x="32" y="184" fill="#627168" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.1">RUNTIME  /  TOOLING  /  RETRIEVAL</text>
-  <circle cx="503" cy="118" r="62" fill="#f2f5ef"/>
-  <path d="M477 128v-27l26-15 26 15v29l-26 15-26-15Z" fill="none" stroke="#456b55" stroke-width="2"/>
-  <path d="m490 115 9 9 18-20" fill="none" stroke="#87a78e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1" y="1" width="598" height="228" rx="18" fill="#f8fafd" stroke="#e1e8f0"/>
+  <path d="M32 27h28" stroke="#496b91" stroke-width="2"/>
+  <text x="72" y="32" fill="#68798d" font-family="Arial,sans-serif" font-size="12" letter-spacing="2.1">04 / OPEN SOURCE</text>
+  <text x="32" y="100" fill="#1d2d42" font-family="Georgia,'Noto Serif SC',serif" font-size="34">28 merged PRs</text>
+  <text x="32" y="132" fill="#52657b" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="16">参与 6 个项目 · 23 个合并于腾讯 WeKnora</text>
+  <text x="32" y="184" fill="#68798d" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.1">RUNTIME  /  TOOLING  /  RETRIEVAL</text>
+  <circle cx="503" cy="118" r="62" fill="#eef3f8"/>
+  <path d="M477 128v-27l26-15 26 15v29l-26 15-26-15Z" fill="none" stroke="#496b91" stroke-width="2"/>
+  <path d="m490 115 9 9 18-20" fill="none" stroke="#9aafc5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
