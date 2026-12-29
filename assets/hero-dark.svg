@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="154" viewBox="0 0 920 154" role="img" aria-labelledby="title">
-  <title id="title">澍 · icearia0219 · Open to work</title>
+  <title id="title">松涧泠 · icearia0219 · Open to work</title>
   <defs>
     <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r=".9" fill="#557aa6"/></pattern>
     <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".28" stop-color="white"/></linearGradient>
@@ -42,7 +42,7 @@
       <circle cx="42" cy="43" r="10.5" fill="#619dfa" opacity=".13"/>
       <circle cx="42" cy="43" r="5" fill="#82b6ff"/>
       <text x="62" y="49" font-size="17.5" fill="#82b6ff" font-weight="650" letter-spacing="2.8">OPEN TO WORK</text>
-      <text x="30" y="114" font-size="52" fill="#f3f7ff" font-weight="650">澍</text>
+      <text x="30" y="114" font-size="32" fill="#f3f7ff" font-weight="650">松涧泠</text>
       <path d="M110 73l-10 44" stroke="#394d6b" stroke-width="2.5"/>
       <text x="129" y="112" font-size="49" letter-spacing="-1.5" fill="#f3f7ff" font-weight="580">icearia0219</text>
     </g>
