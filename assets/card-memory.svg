@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="230" viewBox="0 0 600 230">
-  <rect x="1" y="1" width="598" height="228" rx="18" fill="#fffefa" stroke="#e6e9e3"/>
-  <path d="M32 27h28" stroke="#456b55" stroke-width="2"/>
-  <text x="72" y="32" fill="#627168" font-family="Arial,sans-serif" font-size="12" letter-spacing="2.1">02 / AGENT MEMORY</text>
-  <text x="32" y="100" fill="#17251e" font-family="Georgia,'Noto Serif SC',serif" font-size="32">Memory spaces</text>
-  <text x="32" y="132" fill="#46564c" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="16">DeepSeek Harness 跨会话记忆</text>
-  <text x="32" y="184" fill="#627168" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.1">TYPESCRIPT  /  SQLITE  /  MCP</text>
-  <circle cx="503" cy="118" r="62" fill="#f2f5ef"/>
-  <circle cx="503" cy="118" r="25" fill="none" stroke="#456b55" stroke-width="2"/>
-  <circle cx="503" cy="118" r="43" fill="none" stroke="#b7c7b8" stroke-width="1.5" stroke-dasharray="3 6"/>
-  <circle cx="503" cy="75" r="5" fill="#456b55"/><circle cx="541" cy="140" r="5" fill="#87a78e"/><circle cx="466" cy="139" r="5" fill="#87a78e"/>
-  <circle cx="503" cy="118" r="6" fill="#456b55"/>
+  <rect x="1" y="1" width="598" height="228" rx="18" fill="#f8fafd" stroke="#e1e8f0"/>
+  <path d="M32 27h28" stroke="#496b91" stroke-width="2"/>
+  <text x="72" y="32" fill="#68798d" font-family="Arial,sans-serif" font-size="12" letter-spacing="2.1">02 / AGENT MEMORY</text>
+  <text x="32" y="100" fill="#1d2d42" font-family="Georgia,'Noto Serif SC',serif" font-size="32">Memory spaces</text>
+  <text x="32" y="132" fill="#52657b" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="16">DeepSeek Harness 跨会话记忆</text>
+  <text x="32" y="184" fill="#68798d" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.1">TYPESCRIPT  /  SQLITE  /  MCP</text>
+  <circle cx="503" cy="118" r="62" fill="#eef3f8"/>
+  <circle cx="503" cy="118" r="25" fill="none" stroke="#496b91" stroke-width="2"/>
+  <circle cx="503" cy="118" r="43" fill="none" stroke="#c5d1df" stroke-width="1.5" stroke-dasharray="3 6"/>
+  <circle cx="503" cy="75" r="5" fill="#496b91"/><circle cx="541" cy="140" r="5" fill="#9aafc5"/><circle cx="466" cy="139" r="5" fill="#9aafc5"/>
+  <circle cx="503" cy="118" r="6" fill="#496b91"/>
 </svg>
