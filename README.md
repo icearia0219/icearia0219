@@ -1,12 +1,15 @@
-<p><sub>AI SYSTEMS · ENGINEERING PORTFOLIO</sub></p>
-
-# 松涧泠
-
-**AI Agent Engineer**　/　Runtime · Tool Calling · RAG
-
-把 Agent 做成可靠、可验证的工程系统。正在寻找 AI Agent 工程师机会。
-
-[邮箱](mailto:1749504068@qq.com)　·　[博客](https://icearia0219.github.io/)　·　[在线试用 QuoteFlow ↗](https://icearia0219.github.io/quoteflow/try/)　·　[试用 DSH 跨会话记忆 ↗](https://github.com/icearia0219/dsh-memory-spaces/blob/main/README.zh.md#quick-start)
+<table>
+  <tr>
+    <td width="112" valign="middle"><img src="./assets/identity-mark.svg" alt="松涧泠的山水标记" width="88" /></td>
+    <td valign="middle">
+      <sub>AI SYSTEMS&nbsp;&nbsp; / &nbsp;&nbsp;ENGINEERING</sub><br />
+      <h1>松涧泠</h1>
+      <strong>AI Agent Engineer</strong>　·　Runtime　·　Tool Calling　·　RAG<br /><br />
+      把 Agent 做成可靠、可验证的工程系统。正在寻找 AI Agent 工程师机会。<br /><br />
+      <a href="mailto:1749504068@qq.com">邮箱</a>　·　<a href="https://icearia0219.github.io/">博客</a>　·　<a href="https://icearia0219.github.io/quoteflow/">QuoteFlow 实录 ↗</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
