@@ -15,6 +15,8 @@
 
 ### SELECTED WORK
 
+[在线试用 QuoteFlow · 改量核价 ↗](https://icearia0219.github.io/quoteflow/try/)　·　[试用 DSH 插件 · 跨会话记忆 ↗](https://github.com/icearia0219/dsh-memory-spaces/blob/main/README.zh.md#quick-start)
+
 <table>
   <tr>
     <td width="50%"><a href="https://github.com/icearia0219/QuoteFlow-Desktop#readme"><img src="./assets/card-quoteflow.svg" alt="QuoteFlow · 智能报价与销售跟单 CRM" width="100%" /></a></td>
