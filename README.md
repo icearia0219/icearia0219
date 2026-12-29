@@ -6,7 +6,7 @@
 
 把 Agent 做成可靠、可验证的工程系统。正在寻找 AI Agent 工程师机会。
 
-[邮箱](mailto:1749504068@qq.com)　·　[博客](https://icearia0219.github.io/)　·　[QuoteFlow 实录 ↗](https://icearia0219.github.io/quoteflow/)
+[邮箱](mailto:1749504068@qq.com)　·　[博客](https://icearia0219.github.io/)　·　[在线试用 QuoteFlow ↗](https://icearia0219.github.io/quoteflow/try/)　·　[试用 DSH 跨会话记忆 ↗](https://github.com/icearia0219/dsh-memory-spaces/blob/main/README.zh.md#quick-start)
 
 ---
 
