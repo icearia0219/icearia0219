@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title">
+  <title id="title">松涧泠 · 山与溪流</title>
+  <rect x="2" y="2" width="140" height="140" rx="28" fill="#f3f6fa" stroke="#dce5ef" stroke-width="2"/>
+  <circle cx="103" cy="38" r="11" fill="#d7e1ed"/>
+  <path d="M22 91 55 47l19 25 13-17 36 48" fill="none" stroke="#607d9f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m38 90 18-24 10 13m27 1 7-9 17 24" fill="none" stroke="#9eb2c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 101c17-8 31 8 48 0s31-8 54 0M25 113c14-6 26 6 41 0s29-7 47 0" fill="none" stroke="#7892b0" stroke-width="2" stroke-linecap="round"/>
+  <path d="M66 81c-2 12 4 17 1 24s-1 12 4 18" fill="none" stroke="#496b91" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
