@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="230" viewBox="0 0 600 230">
+  <rect x="1" y="1" width="598" height="228" rx="18" fill="#fffefa" stroke="#e6e9e3"/>
+  <path d="M32 27h28" stroke="#456b55" stroke-width="2"/>
+  <text x="72" y="32" fill="#627168" font-family="Arial,sans-serif" font-size="12" letter-spacing="2.1">01 / PRODUCT ENGINEERING</text>
+  <text x="32" y="100" fill="#17251e" font-family="Georgia,'Noto Serif SC',serif" font-size="34">QuoteFlow</text>
+  <text x="32" y="132" fill="#46564c" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="16">智能报价与销售跟单 CRM</text>
+  <text x="32" y="184" fill="#627168" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.1">GO  /  REACT  /  ELECTRON</text>
+  <circle cx="503" cy="118" r="62" fill="#f2f5ef"/>
+  <path d="M464 139h76M474 121h58M484 103h40" stroke="#456b55" stroke-width="3" stroke-linecap="round"/>
+  <path d="M476 154l20-21 13 9 29-35" fill="none" stroke="#87a78e" stroke-width="2"/>
+  <circle cx="538" cy="107" r="4" fill="#456b55"/>
+</svg>
