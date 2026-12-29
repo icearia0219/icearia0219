@@ -1,22 +1,31 @@
+<p><sub>AI SYSTEMS · ENGINEERING PORTFOLIO</sub></p>
+
 # 松涧泠
 
-**AI Agent Engineer**  ·  Runtime  ·  Tool Calling  ·  RAG
+**AI Agent Engineer**　/　Runtime · Tool Calling · RAG
 
-我专注于把 Agent 做成可靠、可验证的工程系统，关注运行时、工具调用和检索增强。正在寻找 AI Agent 工程师机会。
+把 Agent 做成可靠、可验证的工程系统。正在寻找 AI Agent 工程师机会。
 
-[邮箱](mailto:1749504068@qq.com)　·　[博客](https://icearia0219.github.io/)　·　[QuoteFlow 实录](https://icearia0219.github.io/quoteflow/)
+[邮箱](mailto:1749504068@qq.com)　·　[博客](https://icearia0219.github.io/)　·　[QuoteFlow 实录 ↗](https://icearia0219.github.io/quoteflow/)
 
-## Selected work
+---
 
-| Project | What I built |
-| --- | --- |
-| **[QuoteFlow](https://github.com/icearia0219/QuoteFlow-Desktop#readme)** | 面向 Windows 的智能报价与销售跟单 CRM。Agent 合并分段询价，Go 按阶梯价重新核算；提供 [Windows 下载](https://github.com/icearia0219/QuoteFlow-Desktop/releases/latest) 与 [137 条用例评测](https://github.com/icearia0219/QuoteFlow-Desktop/blob/main/docs/eval-delta-v10.json)。 |
-| **[dsh-memory-spaces](https://github.com/icearia0219/dsh-memory-spaces)** | DeepSeek Harness 跨会话记忆插件。用户控制记忆来源和使用会话，发送前可预览引用；数据保存在本地 SQLite。 |
-| **[AiNativeCrm](https://icearia0219.github.io/case-study.html)** | 基于 WeKnora 的销售跟进助手，支持出处检索、人工审批和任务恢复。 |
+### SELECTED WORK
 
-## Open source
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/icearia0219/QuoteFlow-Desktop#readme"><img src="./assets/card-quoteflow.svg" alt="QuoteFlow · 智能报价与销售跟单 CRM" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/icearia0219/dsh-memory-spaces"><img src="./assets/card-memory.svg" alt="Memory spaces · DeepSeek Harness 跨会话记忆" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://icearia0219.github.io/case-study.html"><img src="./assets/card-ainativecrm.svg" alt="AiNativeCrm · 销售跟进 Agent" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Tencent/WeKnora/pulls?q=is%3Apr%20is%3Amerged%20author%3Aicearia0219"><img src="./assets/card-opensource.svg" alt="Open source · 28 个合并 PR，参与 6 个项目" width="100%" /></a></td>
+  </tr>
+</table>
 
-**28 merged PRs across 6 projects**, including [23 merged in Tencent/WeKnora](https://github.com/Tencent/WeKnora/pulls?q=is%3Apr%20is%3Amerged%20author%3Aicearia0219).
+### OPEN SOURCE
+
+在 [Tencent/WeKnora](https://github.com/Tencent/WeKnora)、[Folio](https://github.com/helsome/folio)、[haiku.rag](https://github.com/ggozad/haiku.rag) 等项目参与 Runtime、MCP 参数精度、RAG 检索和异步审批相关工作。
 
 <details>
 <summary>Selected contributions</summary>
@@ -31,11 +40,11 @@
 
 </details>
 
-## Stack
+### STACK
 
-Go · Python · TypeScript · Agent Runtime · MCP · RAG
+`Go`　`Python`　`TypeScript`　`Agent Runtime`　`MCP`　`RAG`
 
-## Contributions
+### CONTRIBUTION MAP
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/icearia0219/icearia0219/output/github-snake-dark.svg" />
